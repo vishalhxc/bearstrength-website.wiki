@@ -27,6 +27,7 @@ An instance of a routine. Contains data for each individual set.
 * Id (string)
 * Sequence (integer)
 * Set (integer)
+* Weight (integer)
 * Complete (Boolean)
 * BearstrengthUser (BearstrengthUser)
 * Routine (Routine)
