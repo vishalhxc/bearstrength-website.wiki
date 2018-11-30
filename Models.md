@@ -10,13 +10,6 @@ Descriptor for an Activity (Strength, Endurance, Flexibility, Balance, or Other)
 * Id (byte)
 * Name (string)
 
-# BearstrengthUser : IdentityUser
-An authenticated user. _Default field structure is determined by IdentityUser, below fields are relevant_
-* Id (string)
-* Email (string)
-* Name (string)
-* UserName (string)
-
 # Routine
 A list of Activities that make up a workout routine.
 * Id (string)
@@ -37,3 +30,10 @@ An instance of a routine. Contains data for each individual set.
 * Complete (Boolean)
 * BearstrengthUser (BearstrengthUser)
 * Routine (Routine)
+
+# BearstrengthUser : IdentityUser
+An authenticated user. _Default field structure is determined by IdentityUser, below fields are relevant_
+* Id (string)
+* Email (string)
+* Name (string)
+* UserName (string)
