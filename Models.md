@@ -1,0 +1,39 @@
+# Activity
+One instance of an activity or exercise (e.g. bench press, squat, jog, basketball game, etc.)
+* Id (string)
+* User (BearstrengthUser)
+* Name (string)
+* Category (Category)
+
+# Category
+Descriptor for an Activity (Strength, Endurance, Flexibility, Balance, or Other)
+* Id (byte)
+* Name (string)
+
+# BearstrengthUser : IdentityUser
+An authenticated user. _Default field structure is determined by IdentityUser, below fields are relevant_
+* Id (string)
+* Email (string)
+* Name (string)
+* UserName (string)
+
+# Routine
+A list of Activities that make up a workout routine.
+* Id (string)
+* Name (string)
+* Sequence (integer)
+* Sets (integer)
+* Repetitions (integer)
+* Weight (integer)
+* Rest (TimeSpan)
+* BearstrengthUser (BearstrengthUser)
+* Activity (Activity)
+
+# Workout
+An instance of a routine. Contains data for each individual set.
+* Id (string)
+* Sequence (integer)
+* Set (integer)
+* Complete (Boolean)
+* BearstrengthUser (BearstrengthUser)
+* Routine (Routine)
