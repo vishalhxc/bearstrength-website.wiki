@@ -9,8 +9,9 @@ Bearstrength is meant to be lightweight, without additional visual aids or infor
 The application is written in .NET Core 2.1 C#, using a Model-View-Controller (MVC) structure, utilizing Identity for authentication and Entity Framework for code-first migrations. 
 ### Additional technologies used include:
 * Bootstrap 4+ for layout/responsiveness
-* SASS for CSS pre-processing
+* SASS (.scss) for CSS pre-processing
 * JavaScript for animations and calling local web service
-Additional technology will be updated as they are added.
 * Node Package Manager (NPM) for getting the latest versions of packages
 * Gulp task runner to add jQuery/Bootstrap files, compile sass, minify/uglify .js and .css files, etc.
+
+Additional technologies will be added as they are implemented.
