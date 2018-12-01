@@ -38,3 +38,6 @@ An authenticated user. _Default field structure is determined by IdentityUser, b
 * Email (string)
 * Name (string)
 * UserName (string)
+
+# BearstrengthDbContext : DbContext
+An instance of the database context. Needed for CRUD functionality.
