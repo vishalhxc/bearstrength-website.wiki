@@ -40,4 +40,6 @@ An authenticated user. _Default field structure is determined by IdentityUser, b
 * UserName (string)
 
 # BearstrengthDbContext : DbContext
-An instance of the database context. Needed for CRUD functionality.
+An instance of the database context. Needed for CRUD functionality. Properties map the Models to their respective database tables
+* Activities (DbSet<Activity>)
+* Categories (DbSet<Category>)
